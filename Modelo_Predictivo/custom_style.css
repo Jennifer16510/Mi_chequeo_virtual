@@ -1,0 +1,7 @@
+/* Métricas */
+[data-testid="stMetric"] {
+    background-color: #a5acd3;
+    padding: 10px;
+    border-radius: 12px;
+    border: 1px solid #bbdefb;
+}
